@@ -4,15 +4,15 @@ Here is TODO LIST
 
 TODO
 - MUST
--- logging
--- refactor 
--- testcases
---- use python unittest suite 
--- modularize packages
+ - logging
+ - refactor 
+ - testcases
+  * use python unittest suite 
+ - modularize packages
 
 Feature
 - modularize crawler 
--- seperate db implementation for other crawler
+ - seperate db implementation for other crawler
 - restaurant edit tool
 
 SCRIPT
