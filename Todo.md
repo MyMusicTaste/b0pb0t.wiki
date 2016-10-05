@@ -9,6 +9,7 @@ TODO
  - modularize packages
  - .gitignore conf.py and gitadd conf_example.py
  - yelp_id -> unique id 
+ - phrase to dynamo and add locale for translations
  
 
 Feature
