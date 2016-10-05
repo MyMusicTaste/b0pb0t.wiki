@@ -1,7 +1,5 @@
 Welcome to the b0pb0t wiki!
 
-Here is TODO LIST
-
 TODO
 - MUST
  - logging
@@ -9,6 +7,7 @@ TODO
  - testcases
   * use python unittest suite 
  - modularize packages
+ - .gitignore conf.py and gitadd conf_example.py
 
 Feature
 - modularize crawler 
