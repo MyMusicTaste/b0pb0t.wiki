@@ -8,11 +8,15 @@ TODO
   * use python unittest suite 
  - modularize packages
  - .gitignore conf.py and gitadd conf_example.py
+ - yelp_id -> unique id 
+ 
 
 Feature
 - modularize crawler 
  - seperate db implementation for other crawler
 - restaurant edit tool
+- cloudformation the whole setup for automated install.
+
 
 SCRIPT
 - add testcase 
