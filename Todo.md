@@ -7,9 +7,10 @@ TODO
  - testcases
   * use python unittest suite 
  - modularize packages
- - .gitignore conf.py and gitadd conf_example.py
+ - ~~.gitignore conf.py and gitadd conf_example.py~~
  - yelp_id -> unique id 
  - phrase to dynamo and add locale for translations
+ - 예외 상황 발생시 error메시지 + status 초기화.
  
 
 Feature
